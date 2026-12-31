@@ -1,0 +1,8 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Careers</title>
+<style>html,body{margin:0;height:100%}iframe{border:0;width:100%;height:100%}</style></head>
+<body><iframe id="app" title="Careers"></iframe>
+<script>
+var APP = 'https://script.google.com/macros/s/AKfycbwCnPsmG5LnZcaAI3_Xcv4LDBFwC-K3kP8hlLxdqkkZqcuARdPXis6OuTluZ9FoSp33Yg/exec';
+document.getElementById('app').src = APP + location.search;
+</script></body></html>
